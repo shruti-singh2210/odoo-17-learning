@@ -40,12 +40,3 @@ This repository documents my journey of learning Odoo 17 Community development t
 - Constraints
 - Model Inheritance
 
-## Practical Project
-
-### Employee & Task Management System
-
-The project will be developed incrementally while documenting implementation decisions, business logic, and technical concepts.
-
-## Development Progress
-
-This repository will be updated as new concepts and practical features are implemented.
