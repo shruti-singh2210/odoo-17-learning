@@ -31,12 +31,9 @@ This repository documents my journey of learning Odoo 17 Community development t
 - Odoo Architecture
 - Addons and Module Structure
 - ORM and Models
-- Fields and Relational Fields
-- Menus, Actions and XML Views
-- Access Rights and Security
-- CRUD Operations
-- Computed Fields
-- Onchange Methods
-- Constraints
-- Model Inheritance
+
+
+
+
+
 
