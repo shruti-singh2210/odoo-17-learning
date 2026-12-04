@@ -1,0 +1,10 @@
+<odoo>
+    <record id="action_employee" models ="ir.actions.act_widow" >
+        <field name="name"> Employee Name </field>
+        <field name="res_model">employee_management</field>
+        <field name="view_mode">list, form </field>
+
+    </record>
+
+
+</odoo>        

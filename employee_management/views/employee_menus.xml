@@ -1,0 +1,19 @@
+<odoo>
+
+    <menuitem
+        id="menu_employee_root"
+        name="Employee Management"
+        sequence="10"
+    />
+    <menuitem
+        id="menu_employee"
+        name="Employees"
+        parent="menu_employee_root"
+        action="action_employee"
+        sequence="1"
+
+    />
+</odoo>
+
+
+
